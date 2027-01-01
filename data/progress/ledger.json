@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T07:16:05.138Z",
+ "updated": "2027-01-01T07:39:14.238Z",
  "checkpoints": {
   "resume": "data/leads/resume-checkpoint.json",
   "deepRead": "data/leads/deep-read-checkpoint.json",
@@ -64620,16 +64620,196 @@
    "note": "closed issue; diag-only; research or diag needed",
    "by": "advance-sweep"
   },
+  "lead:_TZ3000_9dtcgbqs": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZ3000_a8mhmsol": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
   "lead:_TZ3000_amal63is|TS0002": {
    "status": "done",
    "date": "2026-10-25",
    "note": "cited in JohanBendz#128 Batch 105 only; no Z2M/ZHA/blakadder/Hubitat source found; mfr stays on switch_1gang without TS0002",
    "result": "P3021b 2026-10-24: no existing driver can take the exact couple without a NEW dual: every TS0002 driver except sr_zs_switch (3 gangs) and usb_dongle_dual_repeater shares TS0012 (or other pids) with switch_1gang, which already lists the mfr, so wall_switch_2gang_1way gave _tz3000_amal63is|TS0012 -> switch_1gang,wall_switch_2gang_1way (fp-collision + native-matrix gates red). Needs an owner decision: dedicated TS0002-only 2-gang driver, or move the mfr off switch_1gang | P3021c 2026-10-25: dedicated driver switch_2gang_ts0002 (TS0002 only, runtime of wall_switch_2gang_1way, ZCL onOff EP1/EP2, no 0xEF00); TS0012 stays on switch_1gang; source JohanBendz#128 batch 105 (credited). fp-collision + native-matrix green. master 4094a7a6ed, stable-v5 3061d95f48 (+6621da1c19 local flow wiring), bastien-home 227bb8d070."
   },
+  "lead:_TZ3000_iwtpbrvn": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZ3000_oknvq1nn": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZ3000_sbnmv2rr": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZ3008_bp9q2g03": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZ3210_pz9zmxjj": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZ3210_z1kba38n": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZ3210_zvuvj9uf": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZ3290_au0ygnao": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZ3290_mayan6ep": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZD200_8sql5jcj": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZD200_bgjlfsuy": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZD200_rdbronta": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE200_8sql5jcj": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE200_bgjlfsuy": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE200_fhv95pf1": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE200_hi5qczzt": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE200_mua6ucdj": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE200_nhxzhga5": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
   "lead:_TZE200_wrmhp6b3": {
    "status": "deferred",
    "date": "2026-10-11",
    "note": "curtain_motor vs Z2M CS-201Z soil, need 2nd source"
+  },
+  "lead:_TZE204_8sql5jcj": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE204_hi5qczzt": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE204_jrtvxwvy": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE284_0or4eirj": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE284_6l44ypoc": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE284_fyo3jcz7": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE284_ksqviprv": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE284_n4ekmbve": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE284_qvmmpbye": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
+  },
+  "lead:_TZE284_zgisddrg": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "note": "mfr only, no pid: from monthly-scan-z2m (monthly-scan-z2m); research the exact mfr+pid couple before placing",
+   "by": "monthly-scan-z2m"
   },
   "lost-restore:_tyzb01_4mdqxxnn|ts0222": {
    "status": "done",
