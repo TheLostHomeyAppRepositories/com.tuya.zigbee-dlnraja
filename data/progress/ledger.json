@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T20:04:59.242Z",
+ "updated": "2027-01-01T22:59:40.721Z",
  "checkpoints": {
   "resume": "data/leads/resume-checkpoint.json",
   "deepRead": "data/leads/deep-read-checkpoint.json",
@@ -7302,6 +7302,15 @@
     "wall_curtain_switch"
    ]
   },
+  "diag:068206cabe21b40b": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
+  },
   "diag:06912ba3ff917d5d": {
    "status": "done",
    "date": "2026-10-20",
@@ -7421,6 +7430,15 @@
    "by": "gmail-diagnostics",
    "kind": "general",
    "mailDate": "2026-12-22T09:37:21.000Z"
+  },
+  "diag:0780bbb4f42b4c37": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "19fa1d0a1d3e613b",
+   "note": "interview mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "interview",
+   "mailDate": "2026-12-31T19:13:49.284Z"
   },
   "diag:0793144d609cfd1d": {
    "status": "done",
@@ -7598,6 +7616,18 @@
    "by": "gmail-diagnostics",
    "kind": "general",
    "mailDate": "2026-12-07T09:56:04.000Z"
+  },
+  "diag:0930a36fc516ad0e": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "3f7ae2a4f428a765",
+   "note": "diagnostic mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZ3210_w0qqde0g|TS011F"
+   ]
   },
   "diag:099d78856b3bc50a": {
    "status": "done",
@@ -8139,6 +8169,25 @@
    "kind": "diagnostic",
    "mailDate": "2026-11-26T08:59:12.000Z"
   },
+  "diag:0e59ac24b5bcec20": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "hash": "0625e2f315711a75",
+   "note": "interview mail; 2 couple(s); 1 identity(ies) not in any driver; 1 in several drivers",
+   "by": "gmail-diagnostics",
+   "kind": "interview",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "HOBEIAN|ZG-102Z-IAS-Zone-921",
+    "HOBEIAN|ZG-102Z"
+   ],
+   "unsupported": [
+    "ZG-102Z-IAS-Zone-921"
+   ],
+   "conflicts": [
+    "HOBEIAN"
+   ]
+  },
   "diag:0e660ae157a5d57a": {
    "status": "pending",
    "date": "2026-11-30",
@@ -8239,6 +8288,15 @@
    "by": "fetch-diags",
    "kind": "general",
    "mailDate": "2026-12-07T08:21:30.000Z"
+  },
+  "diag:0f21bfaf64d8a5bf": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "05086f739c5a8706",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.283Z"
   },
   "diag:0f770fb097d4a9c9": {
    "status": "done",
@@ -8797,6 +8855,15 @@
    "kind": "github",
    "mailDate": "2026-10-25T19:20:05.000Z"
   },
+  "diag:17a0f7e7dc2d26fe": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "19fa1d0a1d3e613b",
+   "note": "interview mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "interview",
+   "mailDate": "2026-12-31T19:13:49.284Z"
+  },
   "diag:17bb0a2b30aaa89c": {
    "status": "done",
    "date": "2026-10-28",
@@ -9250,6 +9317,18 @@
    "kind": "general",
    "mailDate": "2026-10-21T09:22:01.000Z"
   },
+  "diag:1cbaa312138c66a0": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "c977100903086050",
+   "note": "diagnostic mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.285Z",
+   "couples": [
+    "_TZ3000_famkxci2|TS0043"
+   ]
+  },
   "diag:1cea9b90076e1a11": {
    "status": "done",
    "date": "2026-12-16",
@@ -9584,6 +9663,25 @@
    "kind": "general",
    "mailDate": "2026-10-31T22:11:52.000Z"
   },
+  "diag:2139e6377fdbd2b9": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "hash": "28c663bd76bb11a5",
+   "note": "interview mail; 2 couple(s); 1 identity(ies) not in any driver; 1 in several drivers",
+   "by": "gmail-diagnostics",
+   "kind": "interview",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "HOBEIAN|ZG-102Z-IAS-Zone-229",
+    "HOBEIAN|ZG-102Z"
+   ],
+   "unsupported": [
+    "ZG-102Z-IAS-Zone-229"
+   ],
+   "conflicts": [
+    "HOBEIAN"
+   ]
+  },
   "diag:21697f1400fb83e2": {
    "status": "done",
    "date": "2026-12-23",
@@ -9627,6 +9725,15 @@
    "note": "general mail; nothing new to act on",
    "by": "gmail-diagnostics",
    "kind": "general",
+   "mailDate": "2026-12-31T19:13:49.284Z"
+  },
+  "diag:220523d284a6678b": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
    "mailDate": "2026-12-31T19:13:49.284Z"
   },
   "diag:221a49c03032fd62": {
@@ -11455,6 +11562,18 @@
    "kind": "general",
    "mailDate": "2026-12-23T00:49:49.000Z"
   },
+  "diag:3581736972a3dcb5": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "77e0f616a35a831f",
+   "note": "interview mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "interview",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZE204_gkfbdvyx|TS0601"
+   ]
+  },
   "diag:358c9bfd0815daea": {
    "status": "done",
    "date": "2027-01-01",
@@ -11601,6 +11720,15 @@
    "kind": "general",
    "mailDate": "2026-12-12T17:59:50.000Z"
   },
+  "diag:3651ebd795900992": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "f3a31203cc353c8f",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.285Z"
+  },
   "diag:3657cc6833775afa": {
    "status": "pending",
    "date": "2026-10-25",
@@ -11655,6 +11783,15 @@
    "by": "fetch-diags",
    "kind": "diagnostic",
    "mailDate": "2026-12-31T19:13:49.285Z"
+  },
+  "diag:377c3e59abde5025": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
   },
   "diag:37ca8ba7f3a1eb9e": {
    "status": "done",
@@ -11968,6 +12105,15 @@
    "by": "gmail-diagnostics",
    "kind": "general",
    "mailDate": "2026-10-20T13:22:19.000Z"
+  },
+  "diag:3ade93c0ca998876": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
   },
   "diag:3af7c87671ce5211": {
    "status": "done",
@@ -13159,6 +13305,15 @@
    "kind": "general",
    "mailDate": "2026-12-22T11:21:08.000Z"
   },
+  "diag:48a4224576d2ec71": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
+  },
   "diag:48a4720b773a4d6d": {
    "status": "done",
    "date": "2026-11-02",
@@ -13528,6 +13683,18 @@
    "kind": "diagnostic",
    "mailDate": "2026-12-31T19:13:49.284Z"
   },
+  "diag:4d2866a5f0cea2ab": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "707822bda01636da",
+   "note": "diagnostic mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZE284_iadro9bf|TS0601"
+   ]
+  },
   "diag:4d33ba6b7abc96f8": {
    "status": "done",
    "date": "2026-10-21",
@@ -13881,6 +14048,15 @@
    "by": "tuya-deep-diag",
    "kind": "general",
    "mailDate": "2026-10-19T09:33:06.000Z"
+  },
+  "diag:51650389538be58c": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "05086f739c5a8706",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.283Z"
   },
   "diag:5184e9449f36f91c": {
    "status": "done",
@@ -14550,6 +14726,18 @@
    "by": "fetch-diags",
    "kind": "general",
    "mailDate": "2026-10-25T15:15:52.000Z"
+  },
+  "diag:5852850ec2182094": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "c111bd12c9d1beca",
+   "note": "diagnostic mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZ3000_zutizvyk|TS0203"
+   ]
   },
   "diag:588a5e52e638937d": {
    "status": "done",
@@ -15406,6 +15594,18 @@
    "kind": "general",
    "mailDate": "2026-12-27T19:14:42.000Z"
   },
+  "diag:62005df27b6a7a18": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "fa179802edc4330c",
+   "note": "interview mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "interview",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZE284_iadro9bf|TS0601"
+   ]
+  },
   "diag:6209a2f345c46e1f": {
    "status": "done",
    "date": "2026-11-17",
@@ -15532,6 +15732,16 @@
    "by": "fetch-diags",
    "kind": "general",
    "mailDate": "2026-11-15T18:14:35.000Z"
+  },
+  "diag:62b84bee9cefc069": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "55fd75f471322d50",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "kb": "radar_timing"
   },
   "diag:62c2f51d115c778e": {
    "status": "done",
@@ -15692,6 +15902,15 @@
    "by": "gmail-diagnostics",
    "kind": "general",
    "mailDate": "2026-12-18T14:50:42.000Z"
+  },
+  "diag:63ff5aaa131e60d2": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
   },
   "diag:6403de46d05787f2": {
    "status": "done",
@@ -16250,6 +16469,18 @@
    "kind": "general",
    "mailDate": "2026-12-13T22:40:11.000Z"
   },
+  "diag:69d1d3c52a59dfa5": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "cf82fa25f187b997",
+   "note": "interview mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "interview",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZ3000_b4awzgct|TS0041"
+   ]
+  },
   "diag:69df26e821d66bc3": {
    "status": "pending",
    "date": "2026-10-21",
@@ -16383,6 +16614,18 @@
    "by": "tuya-deep-diag",
    "kind": "general",
    "mailDate": "2026-10-19T08:44:23.000Z"
+  },
+  "diag:6bc701eebfda1e71": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "171b70c24f3ba8e9",
+   "note": "diagnostic mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.285Z",
+   "couples": [
+    "_TZ3000_gwkzibhs|TS004F"
+   ]
   },
   "diag:6c0255340b2a88ad": {
    "status": "done",
@@ -16994,6 +17237,16 @@
     "HOBEIAN"
    ]
   },
+  "diag:7417e8e769b0ff3f": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "hash": "1dc859a06545535a",
+   "note": "crash_report mail; 1 error line(s)",
+   "by": "gmail-diagnostics",
+   "kind": "crash_report",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "errors": 1
+  },
   "diag:741bbb79fcbbd432": {
    "status": "done",
    "date": "2026-12-14",
@@ -17222,6 +17475,25 @@
    "mailDate": "2026-12-31T19:13:49.285Z",
    "unsupported": [
     "_TZ3210_w0qqde"
+   ]
+  },
+  "diag:779a4c3a3032330d": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "hash": "fc74c06da8096078",
+   "note": "diagnostic mail; 2 couple(s); 1 identity(ies) not in any driver; 1 in several drivers",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "HOBEIAN|ZG-102Z-CIE-Enrollment-51",
+    "HOBEIAN|ZG-102Z"
+   ],
+   "unsupported": [
+    "ZG-102Z-CIE-Enrollment-51"
+   ],
+   "conflicts": [
+    "HOBEIAN"
    ]
   },
   "diag:77cf290e9e3516ff": {
@@ -18032,6 +18304,15 @@
    "kind": "general",
    "mailDate": "2026-10-25T15:42:31.000Z"
   },
+  "diag:8117066e52f2447c": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
+  },
   "diag:811e671c1056115f": {
    "status": "done",
    "date": "2026-12-29",
@@ -18390,6 +18671,18 @@
    "kind": "general",
    "mailDate": "2026-11-29T23:14:09.000Z"
   },
+  "diag:84f875bf7faae30c": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "ffc8be1755714dd3",
+   "note": "diagnostic mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.285Z",
+   "couples": [
+    "_TZ3000_b4awzgct|TS0041"
+   ]
+  },
   "diag:852ee71801ded766": {
    "status": "done",
    "date": "2026-12-05",
@@ -18398,6 +18691,19 @@
    "by": "fetch-diags",
    "kind": "general",
    "mailDate": "2026-12-05T19:56:47.000Z"
+  },
+  "diag:8545934e3a2cc6bc": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "91989d8d92f34342",
+   "note": "diagnostic mail; 2 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZ3000_an5rjiwd|TS0041",
+    "_TZ3000_an5rjiwd|TS0044"
+   ]
   },
   "diag:854eebd1a216648c": {
    "status": "pending",
@@ -19138,6 +19444,15 @@
    "kind": "general",
    "mailDate": "2026-12-13T18:02:17.000Z"
   },
+  "diag:8c6cef7f36fd2a93": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "f3a31203cc353c8f",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.285Z"
+  },
   "diag:8c74f8d24b059024": {
    "status": "done",
    "date": "2026-12-05",
@@ -19231,6 +19546,15 @@
    "by": "gmail-diagnostics",
    "kind": "general",
    "mailDate": "2026-12-14T07:09:40.000Z"
+  },
+  "diag:8d5785369c5872e8": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
   },
   "diag:8d5833e14b54f1d9": {
    "status": "pending",
@@ -19371,6 +19695,18 @@
    "by": "gmail-diagnostics",
    "kind": "general",
    "mailDate": "2026-11-02T23:34:42.000Z"
+  },
+  "diag:8f2d592acd6aa9ce": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "hash": "c0f4adfd2ddadee8",
+   "note": "diagnostic mail; 1 identity(ies) not in any driver",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.285Z",
+   "unsupported": [
+    "_TZ3210_w0qqde"
+   ]
   },
   "diag:8f6291a71f84e55b": {
    "status": "done",
@@ -19723,6 +20059,18 @@
    "by": "tuya-deep-diag",
    "kind": "general",
    "mailDate": "2026-10-31T22:11:43.000Z"
+  },
+  "diag:934091e93b1a06d8": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "cf82fa25f187b997",
+   "note": "interview mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "interview",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZ3000_b4awzgct|TS0041"
+   ]
   },
   "diag:93605aa27f9a92cf": {
    "status": "done",
@@ -20575,6 +20923,19 @@
    "kind": "device_issue",
    "mailDate": "2026-12-13T14:12:16.000Z"
   },
+  "diag:9b7a8008fa4c4e87": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "91cbd2cf7b767384",
+   "note": "diagnostic mail; 2 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.285Z",
+   "couples": [
+    "_TZ3000_an5rjiwd|TS0041",
+    "_TZ3000_an5rjiwd|TS0044"
+   ]
+  },
   "diag:9b91ac1898279daf": {
    "status": "done",
    "date": "2026-11-01",
@@ -20659,6 +21020,15 @@
    "by": "gmail-diagnostics",
    "kind": "general",
    "mailDate": "2026-11-29T02:55:07.000Z"
+  },
+  "diag:9bf00b4ad5a65cb8": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
   },
   "diag:9c337d2231b62183": {
    "status": "done",
@@ -21474,6 +21844,15 @@
    "kind": "general",
    "mailDate": "2026-12-21T07:10:04.000Z"
   },
+  "diag:a60d1ceace2349b8": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
+  },
   "diag:a62ae3b6d70eab90": {
    "status": "done",
    "date": "2026-10-26",
@@ -21939,6 +22318,19 @@
    "kind": "general",
    "mailDate": "2026-10-18T23:30:58.000Z"
   },
+  "diag:abc004524a44574d": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "hash": "1f178d97615fab4a",
+   "note": "diagnostic mail; 1 identity(ies) not in any driver",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.285Z",
+   "unsupported": [
+    "_TZ321C_fkziha"
+   ],
+   "kb": "radar_timing"
+  },
   "diag:abcbbe4edf99d6e3": {
    "status": "pending",
    "date": "2027-01-01",
@@ -21984,6 +22376,25 @@
    "by": "gmail-diagnostics",
    "kind": "general",
    "mailDate": "2026-12-20T20:04:34.000Z"
+  },
+  "diag:ac49ef886252bc2d": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "hash": "0082284decfa99b5",
+   "note": "diagnostic mail; 2 couple(s); 1 identity(ies) not in any driver; 1 in several drivers",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "HOBEIAN|ZG-102Z-CIE-Enrollment-286",
+    "HOBEIAN|ZG-102Z"
+   ],
+   "unsupported": [
+    "ZG-102Z-CIE-Enrollment-286"
+   ],
+   "conflicts": [
+    "HOBEIAN"
+   ]
   },
   "diag:ac5711662e0ddf3e": {
    "status": "done",
@@ -22384,6 +22795,18 @@
    "kind": "general",
    "mailDate": "2026-11-30T14:37:07.000Z"
   },
+  "diag:aff52b8e4270acac": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "b8944988b546d60a",
+   "note": "diagnostic mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZ3000_b4awzgct|TS0041"
+   ]
+  },
   "diag:b026ec745b90a6b3": {
    "status": "done",
    "date": "2026-10-24",
@@ -22547,6 +22970,18 @@
    "by": "fetch-diags",
    "kind": "github",
    "mailDate": "2026-10-28T05:03:14.000Z"
+  },
+  "diag:b24fcba53fd6e0c2": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "707822bda01636da",
+   "note": "diagnostic mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZE284_iadro9bf|TS0601"
+   ]
   },
   "diag:b25ab2e33129d174": {
    "status": "done",
@@ -22716,6 +23151,15 @@
    "couples": [
     "_TZ3000_gwkzibhs|TS004F"
    ]
+  },
+  "diag:b341bf8056c6a274": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "f3a31203cc353c8f",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.285Z"
   },
   "diag:b3644e22354bdddd": {
    "status": "done",
@@ -23124,6 +23568,15 @@
    "by": "fetch-diags",
    "kind": "general",
    "mailDate": "2026-10-25T15:23:24.000Z"
+  },
+  "diag:b6eccd27447e8716": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
   },
   "diag:b72826792f06461c": {
    "status": "done",
@@ -24490,6 +24943,15 @@
    "kind": "diagnostic",
    "mailDate": "2026-11-12T10:39:32.000Z"
   },
+  "diag:c77edaa3309b284b": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
+  },
   "diag:c7c3ed57adf23c1b": {
    "status": "done",
    "date": "2026-12-22",
@@ -25212,6 +25674,15 @@
    "kind": "general",
    "mailDate": "2026-12-28T12:43:58.000Z"
   },
+  "diag:cffb0a05e3ebc571": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
+  },
   "diag:d01c5192705c31ad": {
    "status": "done",
    "date": "2026-12-20",
@@ -25220,6 +25691,18 @@
    "by": "gmail-diagnostics",
    "kind": "general",
    "mailDate": "2026-12-20T00:48:22.000Z"
+  },
+  "diag:d07cd35364d3ab6a": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "c111bd12c9d1beca",
+   "note": "diagnostic mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZ3000_zutizvyk|TS0203"
+   ]
   },
   "diag:d09622ae0b8d91f3": {
    "status": "done",
@@ -25568,6 +26051,18 @@
    "kind": "general",
    "mailDate": "2026-12-23T19:05:46.000Z"
   },
+  "diag:d346c0200ca1b5d5": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "c50f67e651ecaea3",
+   "note": "diagnostic mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZ3000_famkxci2|TS0043"
+   ]
+  },
   "diag:d356ce803468c9fb": {
    "status": "done",
    "date": "2026-10-20",
@@ -25677,6 +26172,16 @@
    "by": "gmail-diagnostics",
    "kind": "general",
    "mailDate": "2026-10-20T13:31:56.000Z"
+  },
+  "diag:d48ad152ba2a394a": {
+   "status": "pending",
+   "date": "2027-01-01",
+   "hash": "1dc859a06545535a",
+   "note": "crash_report mail; 1 error line(s)",
+   "by": "gmail-diagnostics",
+   "kind": "crash_report",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "errors": 1
   },
   "diag:d4c1828e51b362fb": {
    "status": "done",
@@ -26350,6 +26855,15 @@
    "kind": "general",
    "mailDate": "2026-10-21T13:24:45.000Z"
   },
+  "diag:dc55a9434feb22f2": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "f3a31203cc353c8f",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.285Z"
+  },
   "diag:dc5c9f2ca7111e1b": {
    "status": "done",
    "date": "2027-01-01",
@@ -26670,6 +27184,18 @@
    "kind": "general",
    "mailDate": "2026-12-05T18:46:33.000Z"
   },
+  "diag:e01b6778b2d1b903": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "02c478e845195702",
+   "note": "diagnostic mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZ3000_gwkzibhs|TS004F"
+   ]
+  },
   "diag:e04665d32b212fbe": {
    "status": "done",
    "date": "2026-12-20",
@@ -26705,6 +27231,18 @@
    "by": "gmail-diagnostics",
    "kind": "general",
    "mailDate": "2026-11-28T09:26:42.000Z"
+  },
+  "diag:e0ea3f28cb9c43c3": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "fa179802edc4330c",
+   "note": "interview mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "interview",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZE284_iadro9bf|TS0601"
+   ]
   },
   "diag:e123dda4ddcd0041": {
    "status": "done",
@@ -27649,6 +28187,15 @@
    "kind": "github",
    "mailDate": "2026-12-21T06:55:29.000Z"
   },
+  "diag:ebd3451793365179": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "d73468d739f3c8e6",
+   "note": "diagnostic mail; nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "diagnostic",
+   "mailDate": "2026-12-31T19:13:49.284Z"
+  },
   "diag:ec01198bb59f1376": {
    "status": "done",
    "date": "2026-12-16",
@@ -27783,6 +28330,18 @@
    "by": "tuya-deep-diag",
    "kind": "general",
    "mailDate": "2026-10-19T15:07:12.000Z"
+  },
+  "diag:eed8a3f7492e4dd3": {
+   "status": "done",
+   "date": "2027-01-01",
+   "hash": "77e0f616a35a831f",
+   "note": "interview mail; 1 couple(s); nothing new to act on",
+   "by": "gmail-diagnostics",
+   "kind": "interview",
+   "mailDate": "2026-12-31T19:13:49.284Z",
+   "couples": [
+    "_TZE204_gkfbdvyx|TS0601"
+   ]
   },
   "diag:eee4b68556f5439a": {
    "status": "done",
