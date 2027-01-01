@@ -1,7 +1,7 @@
 # Open leads
 
 - Provisional tier: 22 (data/leads/provisional-couples.json)
-- KB candidates not yet in a driver: 239 with a reliable source (conf 0.85–0.9), 71 single weak source (conf ≤0.7). Staged, not applied (manifest-size hold).
+- KB candidates not yet in a driver: 248 with a reliable source (conf 0.85–0.9), 71 single weak source (conf ≤0.7). Staged, not applied (manifest-size hold).
 
 | mfr | pid | status | conf | source |
 |---|---|---|---|---|
@@ -13,74 +13,74 @@
 | `_TZE284_fziifcxj` | TS0601 | demoted | 0.6 | mfr in evidence + unique productId in references |
 | `_TZE284_xr5yfele` | TS0601 | promoted | 0.6 | mfr in evidence + unique productId in references |
 | `_TZ3290_acv1biec` | TS1201 | unconfirmed | 0.5 | added with P3404 next to _TZ3290_8xzb2ghn; no external reference found (absent from zhc tuya.ts @ed29f80) |
-| `_TZ3000_6ycqll7a` | TS011F | unconfirmed | 0.5 | zhc tuya.ts @0d29896 (window f368dcd..0d29896) |
-| `_TZ3218_sfjr4fnz` | TS0002 | unconfirmed | 0.5 | zhc engo.ts @0d29896 (window f368dcd..0d29896) |
-| `_TZD200_sjq0qok6` | TS0225 | unconfirmed | 0.5 | zhc hobeian.ts @0d29896 (window f368dcd..0d29896) |
-| `_TZD200_1a9lu9iy` | TS0225 | unconfirmed | 0.5 | zhc hobeian.ts @0d29896 (window f368dcd..0d29896) |
+| `_TZ3000_6ycqll7a` | TS011F | promoted | 0.95 | zhc tuya.ts @0d29896 (window f368dcd..0d29896) |
+| `_TZ3218_sfjr4fnz` | TS0002 | promoted | 0.95 | zhc engo.ts @0d29896 (window f368dcd..0d29896) |
+| `_TZD200_sjq0qok6` | TS0225 | promoted | 0.5 | zhc hobeian.ts @0d29896 (window f368dcd..0d29896) |
+| `_TZD200_1a9lu9iy` | TS0225 | promoted | 0.5 | zhc hobeian.ts @0d29896 (window f368dcd..0d29896) |
 | `_TZE200_kafooqvr` | TS0601 | unconfirmed | 0.5 | zhc knockautx.ts @0d29896 (window f368dcd..0d29896) |
 | `_TZE200_mua6ucdj` | TS0601 | unconfirmed | 0.5 | zhc tuya.ts @0d29896 (window f368dcd..0d29896) |
 | `_TZE200_urvgsb2x` | TS0601 | unconfirmed | 0.5 | zhc homycloud.ts @0d29896 (window f368dcd..0d29896) |
 | `_TZE204_jrtvxwvy` | TS0601 | unconfirmed | 0.5 | zhc tuya.ts @0d29896 (window f368dcd..0d29896) |
-| `_TZE204_lnsk1ead` | TS0601 | unconfirmed | 0.5 | zhc movesmart.ts @0d29896 (window f368dcd..0d29896) |
-| `_TZE284_hva0ao7p` | TS0601 | unconfirmed | 0.5 | zhc sygonix.ts @0d29896 (window f368dcd..0d29896) |
-| `_TZE20C1000000_9segdjw4` | TS0601 | unconfirmed | 0.5 | zhc nova_digital.ts @0d29896 (window f368dcd..0d29896) |
-| `_TZE28C1000000_1co7rppm` | TS0601 | unconfirmed | 0.5 | zhc tuya.ts @0d29896 (window f368dcd..0d29896) |
+| `_TZE204_lnsk1ead` | TS0601 | promoted | 0.95 | zhc movesmart.ts @0d29896 (window f368dcd..0d29896) |
+| `_TZE284_hva0ao7p` | TS0601 | promoted | 0.95 | zhc sygonix.ts @0d29896 (window f368dcd..0d29896) |
+| `_TZE20C1000000_9segdjw4` | TS0601 | promoted | 0.95 | zhc nova_digital.ts @0d29896 (window f368dcd..0d29896) |
+| `_TZE28C1000000_1co7rppm` | TS0601 | promoted | 0.5 | zhc tuya.ts @0d29896 (window f368dcd..0d29896) |
 | `_TZE284_fziifcxj` | TS0225 | demoted | 0.4 | github-issue https://github.com/dlnraja/com.tuya.zigbee/issues/557 (multi-pid, confirmed pairing) |
 | `_TZE284_fziifcxj` | TS0042 | demoted | 0.4 | github-issue https://github.com/dlnraja/com.tuya.zigbee/issues/557 (multi-pid, confirmed pairing) |
-| `TS0201-z` | Tuya | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/custom/telink.py |
+| `TS0201-z` | Tuya | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/custom/telink.py |
 | `TSL-TRV-TV05ZG` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TV02-Zigbee.html |
 | `TUYATEC-lakq7nse` | RH3040 | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/rh3040_motion_sensor.json |
 | `TUYATEC-qun7vq14` | RH3052 | kb-confirmed | 0.9 | https://github.com/blakadder/zigbee/blob/d96e8aaf72ecdad807d3930900d9c8433051d2b4/_zigbee/Hihome_WZB-STH.md |
-| `_TYST11_2atgpdho` | atgpdho | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0601_trv.py |
+| `_TYST11_2atgpdho` | atgpdho | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0601_trv.py |
 | `_TYST11_2dpplnsn` | dpplnsn\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HT-10.html |
-| `_TYST11_7hfcudw5` | hfcudw5 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/tuya_motion.py |
+| `_TYST11_7hfcudw5` | hfcudw5 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/tuya_motion.py |
 | `_TYST11_8daqwrsj` | daqwrsj | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZE200_TYST11_trv.json |
 | `_TYST11_8daqwrsj` | daqwrsj\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SMART-HEAT10.html |
-| `_TYST11_9gvruqf5` | gvruqf5 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/tuya_trv.py |
-| `_TYST11_KGbxAXL2` | GbxAXL2 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/tuya_trv.py |
+| `_TYST11_9gvruqf5` | gvruqf5 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/tuya_trv.py |
+| `_TYST11_KGbxAXL2` | GbxAXL2 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/tuya_trv.py |
 | `_TYST11_KGbxAXL2` | GbxAXL2\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SEA801-Zigbee_SEA802-Zigbee.html |
-| `_TYST11_azqp6ssj` | zqp6ssj | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/tuya_trv.py |
-| `_TYST11_c88teujp` | 88teujp | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/tuya_trv.py |
+| `_TYST11_azqp6ssj` | zqp6ssj | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/tuya_trv.py |
+| `_TYST11_c88teujp` | 88teujp | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/tuya_trv.py |
 | `_TYST11_c88teujp` | 88teujp\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SEA801-Zigbee_SEA802-Zigbee.html |
-| `_TYST11_caj4jz0i` | aj4jz0i | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/tuya_trv.py |
+| `_TYST11_caj4jz0i` | aj4jz0i | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/tuya_trv.py |
 | `_TYST11_caj4jz0i` | aj4jz0i\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SEA801-Zigbee_SEA802-Zigbee.html |
-| `_TYST11_ckud7u2l` | kud7u2l | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0601_trv.py |
-| `_TYST11_cwnjrr72` | wnjrr72 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0601_trv.py |
-| `_TYST11_czk78ptr` | zk78ptr | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0601_trv.py |
-| `_TYST11_d0yu2xgi` | 0yu2xgi | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/tuya_siren.py |
+| `_TYST11_ckud7u2l` | kud7u2l | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0601_trv.py |
+| `_TYST11_cwnjrr72` | wnjrr72 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0601_trv.py |
+| `_TYST11_czk78ptr` | zk78ptr | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0601_trv.py |
+| `_TYST11_d0yu2xgi` | 0yu2xgi | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/tuya_siren.py |
 | `_TYST11_fzo2pocs` | zo2pocs\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0601_cover_1.html |
 | `_TYST11_hhrtiq0x` | hrtiq0x | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZE200_TYST11_trv.json |
-| `_TYST11_i5j6ifxj` | 5j6ifxj | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/tuya_motion.py |
+| `_TYST11_i5j6ifxj` | 5j6ifxj | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/tuya_motion.py |
 | `_TYST11_kfvq6avy` | fvq6avy | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZE200_TYST11_trv.json |
 | `_TYST11_owwdxjbx` | wwdxjbx | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZE200_TYST11_trv.json |
 | `_TYST11_pisltm67` | isltm67\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/S-LUX-ZB.html |
 | `_TYST11_ps5v5jor` | s5v5jor | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZE200_TYST11_trv.json |
 | `_TYST11_qtbrwrfv` | tbrwrfv\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SMART-SMOKE10.html |
 | `_TYST11_udank5zs` | dank5zs\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0601_cover_1.html |
-| `_TYST11_wmcdj3aq` | mcdj3aq | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0601_cover.py |
+| `_TYST11_wmcdj3aq` | mcdj3aq | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0601_cover.py |
 | `_TYST11_wv90ladg` | v90ladg\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HT-08.html |
 | `_TYST11_yfmeg60f` | fmeg60f\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/_TYST11_yfmeg60f.html |
 | `_TYST11_yw7cahqs` | w7cahqs | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SEA801-Zigbee_SEA802-Zigbee.html |
 | `_TYST11_yw7cahqs` | w7cahqs\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SEA801-Zigbee_SEA802-Zigbee.html |
-| `_TYST11_ywdxldoj` | wdxldoj | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0601_trv.py |
+| `_TYST11_ywdxldoj` | wdxldoj | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0601_trv.py |
 | `_TYST11_zivfvd7h` | ivfvd7h | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZE200_TYST11_trv.json |
-| `_TYST11_zuhszj9s` | uhszj9s | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/tuya_trv.py |
+| `_TYST11_zuhszj9s` | uhszj9s | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/tuya_trv.py |
 | `_TYST11_zuhszj9s` | uhszj9s\u0000 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SEA801-Zigbee_SEA802-Zigbee.html |
 | `_TYST12_snr3p274` | TY0A01 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/IFR_7001.html |
-| `_TYST12_srptwvak` | TY0A01 | kb-confirmed | 0.9 | https://github.com/Koenkk/zigbee-herdsman-converters/blob/fd62d6d770f4319ac5b266b01b2b89844831d0ee/src/devices/intelbras.ts#L573 |
-| `_TYST12_xjxt08px` | TY0A01 | kb-confirmed | 0.9 | https://github.com/Koenkk/zigbee-herdsman-converters/blob/fd62d6d770f4319ac5b266b01b2b89844831d0ee/src/devices/intelbras.ts#L573 |
+| `_TYST12_srptwvak` | TY0A01 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/Stark_Zigbee.html |
+| `_TYST12_xjxt08px` | TY0A01 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/Stark_Zigbee.html |
 | `_TYZB01_2jzbhomb` | SM0202 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SBDV-00029.html |
 | `_TYZB01_7yidyqxd` | TS0108 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0108.html |
 | `_TYZB01_epni2jgy` | TS0203 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SBDV-00030.html |
 | `_TYZB01_lzrhtcxu` | SM0201 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SS300.html |
 | `_TYZB01_o63ssaah` | TS0207 | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZ3000_TS0207_water_leak_sensor.json |
 | `_TYZB01_ub7urdza` | TS0041A | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SBDV-00032.html |
-| `_TYZB01_z2umiwvq` | SM0202 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/sm0202_motion.py |
+| `_TYZB01_z2umiwvq` | SM0202 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/sm0202_motion.py |
 | `_TZ1800_akzvkzqq` | TS0211 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HG06668.html |
 | `_TZ1800_ho6i0zk9` | TY0203 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HG06336.html |
 | `_TZ3000_5nrcorgu` | TS0201 | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZ3000_TS0201_temp_hum_sensor.json |
-| `_TZ3000_6ycqll7a` | TS011F | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS011F-GPO.html |
 | `_TZ3000_9dm33lp8` | TS011F | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/LS12136.html |
+| `_TZ3000_9dtcgbqs` | TS0207 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0207_repeater.html |
 | `_TZ3000_a8mhmsol` | TS0002 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/_TZ3000_a8mhmsol.html |
 | `_TZ3000_abaplimj` | TS0207 | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZ3000_TS0207_water_leak_sensor.json |
 | `_TZ3000_amis43tj` | TS0207 | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZ3000_TS0207_water_leak_sensor.json |
@@ -100,10 +100,10 @@
 | `_TZ3000_it1hm1cr` | TS0207 | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZ3000_TS0207_water_leak_sensor.json |
 | `_TZ3000_iwtpbrvn` | TS0011 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0011_switch_module.html |
 | `_TZ3000_j5fbnjeh` | TS0201 | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tesla/tsl-sen-tah_multi_sensor.json |
-| `_TZ3000_lfa05ajd` | TS0201 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0201.py |
+| `_TZ3000_lfa05ajd` | TS0201 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0201.py |
 | `_TZ3000_mnlsbthu` | TS0202 | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZ3000_mnlsbthu_presence_sensor.json |
 | `_TZ3000_n0lphcok` | TS0207 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0207_repeater.html |
-| `_TZ3000_oh7jddmx` | TS0502A | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/lidl/cct.py |
+| `_TZ3000_oh7jddmx` | TS0502A | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/lidl/cct.py |
 | `_TZ3000_oknvq1nn` | TS0001 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZN231392.html |
 | `_TZ3000_piuensvr` | TS0207 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/CK-BL702-ROUTER-01(7018).html |
 | `_TZ3000_rzrykyhb` | TS011F | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HG06338.html |
@@ -117,26 +117,27 @@
 | `_TZ3000_xzhnra8x` | TS011F | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/neo/nas-wr01B_ts011f.json |
 | `_TZ3000_zigisuyh` | TS011F | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZIGBEE-B09-UK.html |
 | `_TZ3000_ztrfrcsu` | TS1001 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/141L100RC.html |
+| `_TZ3002_htouvwyh` | TS0726 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0726_switch.py |
 | `_TZ3008_1a8m8wd6` | TS011F | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/nous/nous_a7z_smart_socket.json |
 | `_TZ3210_2uk4z8ce` | TS011F | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZP-LZ-FR2U.html |
 | `_TZ3210_4ubylghk` | TS110E | kb-confirmed | 0.9 | https://github.com/JohanBendz/com.tuya.zigbee/blob/67c25a6d3ff14fa33bad951218ecc909333724da/drivers/dimmer_2_gang/driver.compose.json |
 | `_TZ3210_4whigl8i` | TS0501 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SSWF01G.html |
-| `_TZ3210_9q49basr` | TS0501B | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0501bs.py |
-| `_TZ3210_agjx0pxt` | TS0501B | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0501bs.py |
+| `_TZ3210_9q49basr` | TS0501B | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0501bs.py |
+| `_TZ3210_agjx0pxt` | TS0501B | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0501bs.py |
 | `_TZ3210_amleyeej` | TS0501B | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/tuya/_TZ3000__TS0207_range_extender.json |
-| `_TZ3210_d062rv7j` | TS0501B | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0501bs.py |
-| `_TZ3210_e5t9bfdv` | TS0501B | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0501bs.py |
+| `_TZ3210_d062rv7j` | TS0501B | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0501bs.py |
+| `_TZ3210_e5t9bfdv` | TS0501B | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0501bs.py |
 | `_TZ3210_ekjc2rzh` | TS0225 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0225_EKAZA.html |
 | `_TZ3210_f0byevky` | TS0503B | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/YSR-MINI-01_rgbcct.html |
 | `_TZ3210_hjxqqofs\u0000` | TS000F | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/501.39.html |
 | `_TZ3210_hs01bacp` | TS030F | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZC301.html |
-| `_TZ3210_i680rtja` | TS0501B | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0501bs.py |
+| `_TZ3210_i680rtja` | TS0501B | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0501bs.py |
 | `_TZ3210_lzqq3u4r` | TS0501 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SSWF01G.html |
-| `_TZ3210_syh4kuef` | TS0501B | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/e8729f67bce19422e890f5df0a19ecb65f721892/zhaquirks/tuya/ts0501bs.py |
+| `_TZ3210_syh4kuef` | TS0501B | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0501bs.py |
 | `_TZ3210_z1kba38n` | TS011F | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SA-T2.html |
+| `_TZ3210_zvuvj9uf` | TS011F | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS011F_2_gang_usb_wall.html |
 | `_TZ3218_fv20refe` | TS011F | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZOT60.html |
 | `_TZ3218_pfnjjx6a` | TS011F | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZOT60.html |
-| `_TZ3218_sfjr4fnz` | TS0002 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/EREL-16ZB.html |
 | `_TZ3290_au0ygnao` | TS1201 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/KCTW1Z.html |
 | `_TZ3290_jxvzqatwgsaqzx1u` | TS1201 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/KCTW1Z.html |
 | `_TZ3290_lypnqvlem5eq1ree` | TS1201 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/KCTW1Z.html |
@@ -149,7 +150,6 @@
 | `_TZD200_bgjlfsuy` | TS0202 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HS209Z.html |
 | `_TZD200_bgjlfsuy` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HS209Z.html |
 | `_TZD200_rdbronta` | TS0202 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HS206Z.html |
-| `_TZD200_sjjp9bti` | TS0202 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HS208Z.html |
 | `_TZD200_y0rvjm11` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZG-308Z.html |
 | `_TZE200_8sql5jcj` | TS0202 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HS207Z.html |
 | `_TZE200_8sql5jcj` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HS207Z.html |
@@ -161,6 +161,8 @@
 | `_TZE200_d2nady2a` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ST001.html |
 | `_TZE200_euszleja` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/G08A-Z20T.html |
 | `_TZE200_f1pvdgoh` | \u0000B | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0601_pir.html |
+| `_TZE200_fhv95pf1` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0601_doorbell_switch.html |
+| `_TZE200_hi5qczzt` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/MD-2105R-ZB.html |
 | `_TZE200_htnnfasr` | TS0601 | kb-confirmed | 0.9 | https://github.com/dresden-elektronik/deconz-rest-plugin/blob/23fcd7679c5e7d04a537e6d82621f6fb3808e3ad/devices/lidl/hg06875.json |
 | `_TZE200_kafooqvr` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/WTFHA025.html |
 | `_TZE200_mua6ucdj` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/T3E_mua6ucdj.html |
@@ -175,19 +177,23 @@
 | `_TZE204_agjqiu4h` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/D4Z-M.html |
 | `_TZE204_d2nady2a` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ST001.html |
 | `_TZE204_euszleja` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/G08A-Z20T.html |
+| `_TZE204_go3tvswy` | TS0601 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0601_switch.py |
+| `_TZE204_hi5qczzt` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/MD-2105R-ZB.html |
 | `_TZE204_huu3td85` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZDMS16-1.html |
 | `_TZE204_jrtvxwvy` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0601_floor_thermostat_jrtvxwvy.html |
-| `_TZE204_lnsk1ead` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/MS-JT-63.html |
+| `_TZE204_kejkymo4` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/BVRF-C001-ZB.html |
 | `_TZE204_myd45weu` | TS0222 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0222_temperature_humidity.html |
+| `_TZE204_pj4eax8z` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/D1Z.html |
 | `_TZE204_qaxkdgyt` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/JKD-816COM-Z.html |
 | `_TZE204_vfnf7zhq` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/D1Z.html |
 | `_TZE204_y4jqpry8` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZMS-206US-4.html |
-| `_TZE20C1000000_9segdjw4` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/MS-TRI-ZB.html |
+| `_TZE204_zxst6zh2` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/D1Z.html |
 | `_TZE21C_dohbhb5k` | TS0001 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/1-ZB-WSD.html |
 | `_TZE21C_i2ij4rb3` | TS0001 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/1-ZB-WSD.html |
 | `_TZE2841000000_2gi1hy8s` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/MB60L-ZG-ZT-TY.html |
 | `_TZE2841000000_2qx7sivb` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0601_vibration_alarm_sensor.html |
 | `_TZE2841000000_4dosadbh` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SZT04.html |
+| `_TZE2841000000_6hrnp30w` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZMP1.html |
 | `_TZE2841000000_7qc2wlqr` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/BL82-TYZ1.html |
 | `_TZE2841000000_7trh4ihp` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0601_vibration_alarm_sensor.html |
 | `_TZE2841000000_8sejxcue` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/TS0601_vibration_alarm_sensor.html |
@@ -204,39 +210,42 @@
 | `_TZE2841000000_mpzuabwk` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SZT04.html |
 | `_TZE2841000000_pislt0wa` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/CZF02.html |
 | `_TZE2841000000_rs62zxk8` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SZT04.html |
-| `_TZE2841000000_smcqit2l` | TS0601 | kb-confirmed | 0.9 | https://github.com/Koenkk/zigbee-herdsman-converters/blob/fd62d6d770f4319ac5b266b01b2b89844831d0ee/src/devices/tuya.ts#L6773 |
+| `_TZE2841000000_smcqit2l` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/BHT-209WM-GCZB.html |
 | `_TZE2841000000_vbgmewta` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/W04-Z10T.html |
 | `_TZE2841000000_yfttaycl` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/N02-Z10T.html |
 | `_TZE2841000000_zzm83zpz` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/R12LM-Z11T.html |
 | `_TZE284_0or4eirj` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/07P4.html |
 | `_TZE284_4fblxpma` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/NAS-WV03B2.html |
 | `_TZE284_4ngwn2pj` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/MH03-8Z-OLED.html |
-| `_TZE284_5w50la7i` | TS0601 | kb-confirmed | 0.9 | https://github.com/Koenkk/zigbee-herdsman-converters/blob/fd62d6d770f4319ac5b266b01b2b89844831d0ee/src/devices/ozsmartthings.ts#L72 |
+| `_TZE284_5w50la7i` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/MG-AU03ZLPV01-NoMeter.html |
 | `_TZE284_6l44ypoc` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HHST001.html |
 | `_TZE284_7qc2wlqr` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/BL82-TYZ1.html |
 | `_TZE284_agjqiu4h` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/D4Z-M.html |
 | `_TZE284_ajhu0zqb` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SZW08.html |
 | `_TZE284_d4h8j2n6` | ZP-301Z | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZP-301Z.html |
+| `_TZE284_fyo3jcz7` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/YIJA-M8-Pro_EN-fyo3jcz7.html |
 | `_TZE284_hqys6frs` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/R12LM-Z10T.html |
 | `_TZE284_huu3td85` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZDMS16-1.html |
-| `_TZE284_hva0ao7p` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SY-6872860.html |
 | `_TZE284_iunyuzwe` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/W04-Z10T.html |
-| `_TZE284_kap2fwgs` | TS0601 | kb-confirmed | 0.9 | https://github.com/Koenkk/zigbee-herdsman-converters/blob/fd62d6d770f4319ac5b266b01b2b89844831d0ee/src/devices/ozsmartthings.ts#L98 |
-| `_TZE284_kgidynmc` | TS0601 | kb-confirmed | 0.9 | https://github.com/Koenkk/zigbee-herdsman-converters/blob/fd62d6d770f4319ac5b266b01b2b89844831d0ee/src/devices/ozsmartthings.ts#L126 |
+| `_TZE284_kap2fwgs` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/MG-AU04ZLPV01-NoMeter.html |
+| `_TZE284_kgidynmc` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/MG-AU05ZLPV01-NoMeter.html |
 | `_TZE284_ksqviprv` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HHST001.html |
-| `_TZE284_n4ekmbve` | TS0601 | kb-confirmed | 0.9 | https://github.com/Koenkk/zigbee-herdsman-converters/blob/fd62d6d770f4319ac5b266b01b2b89844831d0ee/src/devices/tuya.ts#L28196 |
+| `_TZE284_m6lwazh9` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZC-LS02.html |
+| `_TZE284_mqaeyix5` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZBDS11WT.html |
+| `_TZE284_n4ekmbve` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/LM35E-10_17.html |
 | `_TZE284_qvmmpbye` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HHST001.html |
-| `_TZE284_qywu19uu` | TS0601 | kb-confirmed | 0.9 | https://github.com/Koenkk/zigbee-herdsman-converters/blob/fd62d6d770f4319ac5b266b01b2b89844831d0ee/src/devices/ozsmartthings.ts#L156 |
+| `_TZE284_qywu19uu` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/MG-AU06ZLPV01-NoMeter.html |
 | `_TZE284_rhocfd6y` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/07519L.html |
 | `_TZE284_vbgmewta` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/W04-Z10T.html |
+| `_TZE284_xcafstwt` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZBCMR-30.html |
 | `_TZE284_y7hpvgyp` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZM6LT1.html |
 | `_TZE284_yfttaycl` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/N02-Z10T.html |
 | `_TZE284_zgisddrg` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/HHST001.html |
 | `_TZE28C1000000_19jwhi8c` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZN-USC1U-HT.html |
-| `_TZE28C1000000_1co7rppm` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SWDZ-1-B.html |
 | `_TZE28C1000000_2fnssffc` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZM6LT1.html |
 | `_TZE28C1000000_4ngwn2pj` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/MH03-8Z-OLED.html |
 | `_TZE28C1000000_59dz7ioi` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/MH03-3Z-OLED.html |
+| `_TZE28C1000000_8jwv5lbl` | TS0601 | kb-confirmed | 0.9 | https://github.com/zigpy/zha-device-handlers/blob/2aac296847aa24ae295039995ee283be4a3d4e71/zhaquirks/tuya/ts0601_dimmer.py |
 | `_TZE28C1000000_aaeaifez` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/ZWT100.html |
 | `_TZE28C1000000_b8vxct9l` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SZLR08T.html |
 | `_TZE28C1000000_bjf8qum1` | TS0601 | kb-confirmed | 0.9 | https://www.zigbee2mqtt.io/devices/SZLMR10.html |

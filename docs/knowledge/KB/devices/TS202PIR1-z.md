@@ -4,4 +4,4 @@
 
 | manufacturerName | upstream model | DPs (ZHA) | sources |
 |---|---|---|---|
-| `Tuya` |  |  | [ota@4acfcd2](https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/pvvx/1141-0228-01413001-TS202PIR1.zigbee) |
+| `Tuya` |  |  | [ota@e1b870e](https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/pvvx/1141-0228-01413001-TS202PIR1.zigbee) |
