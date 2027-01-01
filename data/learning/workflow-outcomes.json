@@ -1,21 +1,7 @@
 {
  "version": 1,
- "watermark": "2026-12-30T12:44:38.032Z",
+ "watermark": "2027-01-01T13:35:53.188Z",
  "seen": [
-  "ci-fail:46167672746:1",
-  "ci-fail:46167672782:1",
-  "ci-fail:46167607366:1",
-  "ci-fail:46167607432:1",
-  "ci-fail:46167607205:1",
-  "ci-fail:46167607399:1",
-  "ci-fail:46167607498:1",
-  "ci-fail:46167607237:1",
-  "ci-fail:46167521415:1",
-  "ci-fail:46167521568:1",
-  "ci-fail:46166706662:1",
-  "watch:ci-e5b3caf7e01a",
-  "watchdog-run:2026-11-29",
-  "automation-loop:2026-11-29",
   "self-maintain:2026-11-30",
   "ci-fail:46403409535:1",
   "ci-fail:46399657386:1",
@@ -601,15 +587,29 @@
   "watch:7d65ac8624e8",
   "watchdog-run:2026-12-29",
   "automation-loop:2026-12-29",
-  "self-maintain:2026-12-30"
+  "self-maintain:2026-12-30",
+  "watchdog-run:2026-12-30",
+  "automation-loop:2026-12-30",
+  "self-maintain:2027-01-01",
+  "ci-fail:53145790783:1",
+  "ci-fail:53145757216:1",
+  "ci-fail:53142094905:1",
+  "ci-fail:53129659426:1",
+  "ci-fail:53107800701:1",
+  "ci-fail:53080766748:1",
+  "ci-fail:53063343326:1",
+  "ci-fail:53057240016:1",
+  "ci-fail:53031894919:1",
+  "ci-fail:53019609188:1",
+  "ci-fail:53015576072:1"
  ],
  "workflows": {
   "self-maintain": {
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "transient": 0,
    "warn": 0,
-   "okStreak": 64,
+   "okStreak": 65,
    "failStreak": 0,
    "last": [
     "ok",
@@ -623,7 +623,7 @@
     "ok",
     "ok"
    ],
-   "lastAt": "2026-12-30T12:44:38.032Z",
+   "lastAt": "2027-01-01T13:35:38.830Z",
    "hint": "relax"
   },
   "ci-self-check.yml": {
@@ -820,30 +820,30 @@
    "ok": 16,
    "fail": 0,
    "transient": 0,
-   "warn": 47,
+   "warn": 48,
    "okStreak": 16,
    "failStreak": 0,
    "last": [
     "warn",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
     "warn",
-    "ok",
-    "ok",
-    "ok",
-    "ok",
-    "ok",
-    "ok",
     "warn",
     "warn"
    ],
-   "lastAt": "2026-12-29T13:29:13.027Z",
+   "lastAt": "2026-12-30T12:45:57.838Z",
    "hint": "relax"
   },
   "automation-loop": {
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "transient": 0,
    "warn": 0,
-   "okStreak": 63,
+   "okStreak": 64,
    "failStreak": 0,
    "last": [
     "ok",
@@ -857,7 +857,7 @@
     "ok",
     "ok"
    ],
-   "lastAt": "2026-12-29T13:29:27.239Z",
+   "lastAt": "2026-12-30T12:46:12.163Z",
    "hint": "relax"
   },
   "publish-stable.yml": {
@@ -933,15 +933,16 @@
   },
   "autonomy-watchdog.yml": {
    "ok": 0,
-   "fail": 1,
+   "fail": 2,
    "transient": 0,
    "warn": 0,
    "okStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "last": [
+    "fail",
     "fail"
    ],
-   "lastAt": "2026-11-01T11:48:19.232Z",
+   "lastAt": "2027-01-01T13:35:42.537Z",
    "hint": "normal"
   },
   "kb-refresh.yml": {
@@ -1039,16 +1040,19 @@
   },
   "draft-to-test-fleet.yml": {
    "ok": 0,
-   "fail": 1,
+   "fail": 4,
    "transient": 0,
    "warn": 0,
    "okStreak": 0,
-   "failStreak": 1,
+   "failStreak": 4,
    "last": [
+    "fail",
+    "fail",
+    "fail",
     "fail"
    ],
-   "lastAt": "2026-11-08T11:52:45.186Z",
-   "hint": "normal"
+   "lastAt": "2027-01-01T13:35:51.881Z",
+   "hint": "backoff"
   },
   "diag-autoreply-bastien.yml": {
    "ok": 0,
@@ -1264,6 +1268,73 @@
     "transient"
    ],
    "lastAt": "2026-12-24T12:19:51.315Z",
+   "hint": "normal"
+  },
+  "safe-sync-stable.yml": {
+   "ok": 0,
+   "fail": 2,
+   "transient": 0,
+   "warn": 0,
+   "okStreak": 0,
+   "failStreak": 2,
+   "last": [
+    "fail",
+    "fail"
+   ],
+   "lastAt": "2027-01-01T13:35:43.548Z",
+   "hint": "normal"
+  },
+  "crash-triage.yml": {
+   "ok": 0,
+   "fail": 0,
+   "transient": 2,
+   "warn": 0,
+   "okStreak": 0,
+   "failStreak": 0,
+   "last": [
+    "transient",
+    "transient"
+   ],
+   "lastAt": "2027-01-01T13:35:50.651Z",
+   "hint": "normal"
+  },
+  "bastien-backport-nightly.yml": {
+   "ok": 0,
+   "fail": 1,
+   "transient": 0,
+   "warn": 0,
+   "okStreak": 0,
+   "failStreak": 1,
+   "last": [
+    "fail"
+   ],
+   "lastAt": "2027-01-01T13:35:47.135Z",
+   "hint": "normal"
+  },
+  "bastien-promote-upstream.yml": {
+   "ok": 0,
+   "fail": 0,
+   "transient": 1,
+   "warn": 0,
+   "okStreak": 0,
+   "failStreak": 0,
+   "last": [
+    "transient"
+   ],
+   "lastAt": "2027-01-01T13:35:49.603Z",
+   "hint": "normal"
+  },
+  "apple-home-coherence.yml": {
+   "ok": 0,
+   "fail": 1,
+   "transient": 0,
+   "warn": 0,
+   "okStreak": 0,
+   "failStreak": 1,
+   "last": [
+    "fail"
+   ],
+   "lastAt": "2027-01-01T13:35:53.188Z",
    "hint": "normal"
   }
  }

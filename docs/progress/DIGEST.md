@@ -1,32 +1,28 @@
 # Digest automatique (P3048)
 
-_Généré le 30/12/2026 13:46:12 (heure de Paris) par `scripts/automation/digest.cjs`, sans IA, sans envoi : ni mail, ni post, ni commentaire._
+_Généré le 01/01/2027 14:37:09 (heure de Paris) par `scripts/automation/digest.cjs`, sans IA, sans envoi : ni mail, ni post, ni commentaire._
 
 ## Versions
 
 | Branche | App | Version | Dernier statut Athom connu | Gate P3036 |
 |---|---|---|---|---|
 | master | com.dlnraja.tuya.zigbee | 9.0.1772 | 9.0.1772 #3845 test | n/a |
-| stable-v5 | com.dlnraja.tuya.zigbee.stable | 5.12.671 | 5.12.603 #478 test | n/a |
-| bastien-home | com.dlnraja.tuya.zigbee.bastien | 1.0.355 | 1.0.295 #302 test | n/a |
+| stable-v5 | com.dlnraja.tuya.zigbee.stable | ? | 5.12.603 #478 test | n/a |
+| bastien-home | com.dlnraja.tuya.zigbee.bastien | ? | 1.0.295 #302 test | n/a |
 
 ## Échecs CI (72 h)
 
-- 2026-12-29 13:27 UTC · fail · Node 22 runtime tests failed on fix/lot-20261228-marcos-wifi-curtain-crash (strict / node:test strict (P3057-3): no-log)
-- 2026-12-29 13:27 UTC · fail · Node 22 runtime tests failed on fix/lot-20261228-marcos-wifi-curtain-crash (strict / node:test strict (P3057-3): no-log)
-- 2026-12-29 13:27 UTC · fail · Autonomous review failed on master (critical tests / Full critical suite: no-log)
-- 2026-12-29 13:27 UTC · fail · Node 22 runtime tests failed on master (test / Full suite on Node 22: no-log)
-- 2026-12-29 13:27 UTC · fail · Autonomous review failed on master (critical tests / Full critical suite: no-log)
-- 2026-12-29 13:27 UTC · fail · Node 22 runtime tests failed on master (strict / node:test strict (P3057-3): no-log)
-- 2026-12-29 13:27 UTC · fail · 🚀 Publish Stable to Test failed on stable-v5 (Promote to Test / Athom final state gate (red unless Test): no-log)
-- 2026-12-29 13:27 UTC · fail · Publish Zigbee Bastien failed on bastien-home (Publish Bastien house app / Athom final state gate (red unless Test): no-log)
-- 2026-12-29 13:27 UTC · transient · Autonomous review failed on master (critical tests / Full critical suite: econnreset)
-- 2026-12-29 13:27 UTC · transient · 🚀 Publish Stable to Test failed on stable-v5 (Promote to Test / Athom final state gate (red unless Test): econnreset)
-- 2026-12-29 13:27 UTC · transient · Publish Zigbee Bastien failed on bastien-home (Publish Bastien house app / Publish Bastien draft → Test: learned:Process completed with exit code)
-- 2026-12-29 13:27 UTC · transient · 🚀 Publish Stable to Test failed on stable-v5 (Publish to Draft / Publish to Draft: learned:Process completed with exit code)
-- 2026-12-29 13:27 UTC · transient · Auto-Publish on Push failed on master (Validate & Auto-Publish to Homey App Store / Publish to Homey App Store: learned:Process completed with exit code)
-- 2026-12-29 13:27 UTC · transient · 🚀 Publish Stable to Test failed on stable-v5 (Publish to Draft / Publish to Draft: learned:Process completed with exit code)
-- 2026-12-29 13:27 UTC · transient · Publish Zigbee Bastien failed on bastien-home (Publish Bastien house app / Publish Bastien draft → Test: learned:Process completed with exit code)
+- 2027-01-01 13:35 UTC · fail · Apple Home coherence (P3362) failed on master (coherence (stable-v5) / Checkout branch: unknown)
+- 2027-01-01 13:35 UTC · fail · Draft to Test Fleet (3 apps) failed on master (Draft→Test Stable / Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09: unknown)
+- 2027-01-01 13:35 UTC · transient · Crash triage (P3097) failed on master (triage / One issue per signature (create or update counts): learned:Process completed with exit code)
+- 2027-01-01 13:35 UTC · transient · Bastien Promote Upstream failed on master (Bastien → master (autonomous) / Fetch bastien-home: learned:Process completed with exit code)
+- 2027-01-01 13:35 UTC · fail · Draft to Test Fleet (3 apps) failed on master (Draft→Test Stable / Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09: unknown)
+- 2027-01-01 13:35 UTC · fail · Bastien nightly backport (P3388) failed on master (Backport master fixes to bastien-home / Checkout bastien-home: code-or-test)
+- 2027-01-01 13:35 UTC · transient · Crash triage (P3097) failed on master (triage / One issue per signature (create or update counts): learned:Process completed with exit code)
+- 2027-01-01 13:35 UTC · fail · Draft to Test Fleet (3 apps) failed on master (Draft→Test Stable / Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09: unknown)
+- 2027-01-01 13:35 UTC · fail · Safe Sync master → stable-v5 (P52) failed on master (Sync safe changes to stable-v5 / Checkout stable-v5: unknown)
+- 2027-01-01 13:35 UTC · fail · Autonomy watchdog (P3097) failed on master (Personal-data guard (bastien-home) / Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09: unknown)
+- 2027-01-01 13:35 UTC · fail · Safe Sync master → stable-v5 (P52) failed on master (Sync safe changes to stable-v5 / Checkout stable-v5: unknown)
 
 ## Santé (7 jours)
 
@@ -34,10 +30,9 @@ _Généré le 30/12/2026 13:46:12 (heure de Paris) par `scripts/automation/diges
 - Combinaisons brutes des sources (avant élagage prepare-publish, indicatif) : 843568 ; plus gros driver switch_1gang = 143994 ; 41 driver(s) au-dessus de 1008 avant élagage.
 - Plafonds actifs dans auto-publish-on-push.yml : total 15500, par driver 1500, top-up 20000.
 - Workflows rattrapés par une simple relance (instables) : aucun
-- Échecs répétés (même signature ≥ 2) : Node 22 runtime tests 57f650364735 ×5, Node 22 runtime tests 351d901e2c87 ×2, Autonomous review 6b7f6cfbf7a6 ×4
-- Watchdog : 72 workflows planifiés, 2 alerte(s)
-  - repeated-failure `.github/workflows/node22-tests.yml` : 5 failures in 72 h: Node 22 runtime tests failed on fix/lot-20261228-marcos-wifi-curtain-crash (strict / node:test strict (P3057-3): no-log)
-  - repeated-failure `.github/workflows/autonomous-review.yml` : 4 failures in 72 h: Autonomous review failed on master (critical tests / Full critical suite: no-log)
+- Échecs répétés (même signature ≥ 2) : Autonomous review 6b7f6cfbf7a6 ×4, Node 22 runtime tests 57f650364735 ×5, Node 22 runtime tests 351d901e2c87 ×2, Safe Sync master → stable-v5 (P52) a09254c97996 ×2, Draft to Test Fleet (3 apps) da4d8ca5dadf ×3
+- Watchdog : 72 workflows planifiés, 1 alerte(s)
+  - failing `draft-to-test-fleet.yml` : last 3 completed runs failed (newest https://github.com/TheLostHomeyAppRepositories/com.tuya.zigbee-dlnraja/actions/runs/53129659426)
 
 ## Candidats de réponse (rien n'est publié automatiquement)
 
@@ -45,5 +40,5 @@ Aucun.
 
 ## Journal
 
-66 ligne(s) sur 72 h dans `data/progress/automation-journal.jsonl`.
+18 ligne(s) sur 72 h dans `data/progress/automation-journal.jsonl`.
 

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T12:46:11.186Z",
+  "generated": "2027-01-01T13:37:09.045Z",
   "note": "P3048: candidates only. No workflow posts, comments or reacts. A human (or the Grok Bot anti-flood routine) decides.",
   "limits": {
     "autoPost": false,
@@ -48,7 +48,7 @@
     },
     {
       "issue": 859,
-      "reason": "pull request"
+      "reason": "not found"
     },
     {
       "issue": 2381,
@@ -68,7 +68,7 @@
     },
     {
       "issue": 858,
-      "reason": "pull request"
+      "reason": "not found"
     },
     {
       "issue": 2384,
@@ -84,33 +84,19 @@
     },
     {
       "issue": 767,
-      "reason": "closed"
+      "reason": "not found"
     },
     {
       "issue": 850,
-      "about": "`TS601`",
-      "author": "gorper",
-      "url": "https://github.com/dlnraja/com.tuya.zigbee/issues/850",
-      "commit": "4850eee237",
-      "commitAt": "2026-12-27T08:37:34Z",
-      "ci": "pending",
-      "lastAuthor": "gorper",
-      "reason": "CI pending"
+      "reason": "not found"
     },
     {
       "issue": 856,
-      "reason": "pull request"
+      "reason": "not found"
     },
     {
       "issue": 557,
-      "about": "non classé",
-      "author": "dlnraja",
-      "url": "https://github.com/dlnraja/com.tuya.zigbee/issues/557",
-      "commit": "02ef55f469",
-      "commitAt": "2026-12-26T02:34:50Z",
-      "ci": "green",
-      "lastAuthor": "github-actions[bot]",
-      "reason": "last message from a bot"
+      "reason": "not found"
     },
     {
       "issue": 2375,
@@ -122,7 +108,7 @@
     },
     {
       "issue": 854,
-      "reason": "pull request"
+      "reason": "not found"
     }
   ]
 }

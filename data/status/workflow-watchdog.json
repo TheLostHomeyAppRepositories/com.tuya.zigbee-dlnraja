@@ -1,18 +1,12 @@
 {
-  "at": "2026-12-30T12:45:57.845Z",
+  "at": "2027-01-01T13:37:00.376Z",
   "checked": 72,
   "findings": [
     {
-      "kind": "repeated-failure",
-      "sig": "ci-57f650364735",
-      "wf": ".github/workflows/node22-tests.yml",
-      "detail": "5 failures in 72 h: Node 22 runtime tests failed on fix/lot-20261228-marcos-wifi-curtain-crash (strict / node:test strict (P3057-3): no-log)"
-    },
-    {
-      "kind": "repeated-failure",
-      "sig": "ci-6b7f6cfbf7a6",
-      "wf": ".github/workflows/autonomous-review.yml",
-      "detail": "4 failures in 72 h: Autonomous review failed on master (critical tests / Full critical suite: no-log)"
+      "kind": "failing",
+      "sig": "691207d2da94",
+      "wf": "draft-to-test-fleet.yml",
+      "detail": "last 3 completed runs failed (newest https://github.com/TheLostHomeyAppRepositories/com.tuya.zigbee-dlnraja/actions/runs/53129659426)"
     }
   ]
 }
