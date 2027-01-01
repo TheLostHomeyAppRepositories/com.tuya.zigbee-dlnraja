@@ -1,6 +1,6 @@
 {
   "$comment": "Change-driven proposals from data/sources/registry.json. Identifiers + our own one-line summaries; review before landing (W4 couples, research first).",
-  "updated": "2027-01-01T10:16:17.702Z",
+  "updated": "2027-01-01T13:34:53.487Z",
   "proposals": [
     {
       "source": "z2m-issues",
