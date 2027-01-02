@@ -1,41 +1,44 @@
-# 📥 Community Inbox — 2026-11-02 13:36 UTC
+# 📥 Community Inbox — 2027-01-02 12:12 UTC
 
 Généré par `.github/scripts/community-inbox-digest.js` (workflow `community-inbox.yml`).
 
 ## Résumé
 
-- Issues ouvertes : **21** — 🔴 à traiter : **17**, 🟡 attente utilisateur : 1, 🟢 maintainer actif : 3
+- Issues ouvertes : **9** — 🔴 à traiter : **2**, 🟡 attente utilisateur : 2, 🟢 maintainer actif : 5
 - PRs ouvertes : **0**
-- Forum : **0** post(s) sans réponse du maintainer
-- Messages privés (lecture seule, jamais de réponse) : **20** thread(s), 7 mfr, 5 pid, 7 UUID diag
+- Forum : **13** post(s) sans réponse du maintainer
 
 ## 🔴 Issues à traiter
 
-- [#613](https://github.com/dlnraja/com.tuya.zigbee/issues/613) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#612](https://github.com/dlnraja/com.tuya.zigbee/issues/612) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#611](https://github.com/dlnraja/com.tuya.zigbee/issues/611) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#610](https://github.com/dlnraja/com.tuya.zigbee/issues/610) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#609](https://github.com/dlnraja/com.tuya.zigbee/issues/609) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#608](https://github.com/dlnraja/com.tuya.zigbee/issues/608) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#607](https://github.com/dlnraja/com.tuya.zigbee/issues/607) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#606](https://github.com/dlnraja/com.tuya.zigbee/issues/606) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#605](https://github.com/dlnraja/com.tuya.zigbee/issues/605) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#604](https://github.com/dlnraja/com.tuya.zigbee/issues/604) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#603](https://github.com/dlnraja/com.tuya.zigbee/issues/603) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#602](https://github.com/dlnraja/com.tuya.zigbee/issues/602) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#601](https://github.com/dlnraja/com.tuya.zigbee/issues/601) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#600](https://github.com/dlnraja/com.tuya.zigbee/issues/600) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#599](https://github.com/dlnraja/com.tuya.zigbee/issues/599) par @github-actions[bot] — sujet: erreur _(🔴 attente maintainer, maj 2026-11-02)_
-- [#559](https://github.com/dlnraja/com.tuya.zigbee/issues/559) par @Lalla80111 — sujet: non classé _(🔴 escaladé, maj 2026-11-02)_
-- [#550](https://github.com/dlnraja/com.tuya.zigbee/issues/550) par @HiepSVG — sujet: non classé _(🔴 escaladé, maj 2026-11-02)_
+- [#850](https://github.com/dlnraja/com.tuya.zigbee/issues/850) par @gorper — sujet: `TS601` _(🔴 attente maintainer, maj 2026-12-29)_
+- [#559](https://github.com/dlnraja/com.tuya.zigbee/issues/559) par @Lalla80111 — sujet: non classé _(🔴 escaladé, maj 2026-12-22)_
 
 ## 🟡 Auto-résolues, en attente de retour
 
-- [#557](https://github.com/dlnraja/com.tuya.zigbee/issues/557) par @dlnraja — sujet: non classé _(maj 2026-11-02)_
+- [#857](https://github.com/dlnraja/com.tuya.zigbee/issues/857) par @github-actions[bot] — sujet: non classé _(maj 2027-01-01)_
+- [#557](https://github.com/dlnraja/com.tuya.zigbee/issues/557) par @dlnraja — sujet: non classé _(maj 2027-01-02)_
 
 ## 🟢 Maintainer actif dessus
 
-- [#598](https://github.com/dlnraja/com.tuya.zigbee/issues/598) par @oletorv — sujet: appairage — `_TZE284_9ern5sfh` `TS0601` _(maj 2026-11-02)_
-- [#584](https://github.com/dlnraja/com.tuya.zigbee/issues/584) par @stephanmaastricht — sujet: `TS0601` _(maj 2026-11-02)_
-- [#581](https://github.com/dlnraja/com.tuya.zigbee/issues/581) par @hogseto — sujet: non classé _(maj 2026-11-02)_
+- [#848](https://github.com/dlnraja/com.tuya.zigbee/issues/848) par @Mikeverlaan — sujet: contact, demande — `TS0203` _(maj 2026-12-21)_
+- [#844](https://github.com/dlnraja/com.tuya.zigbee/issues/844) par @prpoth — sujet: contact, appairage _(maj 2026-12-21)_
+- [#840](https://github.com/dlnraja/com.tuya.zigbee/issues/840) par @vladivdv-bot — sujet: volet, énergie, batterie _(maj 2026-12-21)_
+- [#771](https://github.com/dlnraja/com.tuya.zigbee/issues/771) par @JohnHomey — sujet: interrupteur, énergie, demande — `_TZ3000_lvhy15ix` `TS0003` _(maj 2026-12-21)_
+- [#683](https://github.com/dlnraja/com.tuya.zigbee/issues/683) par @ericnobel — sujet: appairage — `_TZE200_rhgsbacq` `TS0601` _(maj 2026-12-21)_
+
+## 🌍 Forum — posts sans réponse
+
+- post 813404 par @Peter_van_Werkhoven — sujet: interrupteur, lumière, capteur climat (2026-12-29)
+- post 813722 par @Seba — sujet: non classé (2026-12-29)
+- post 813739 par @Seba — sujet: interrupteur (2026-12-29)
+- post 813758 par @Seba — sujet: lumière, cartes Flow (2026-12-29)
+- post 814084 par @Victor_Bicknese — sujet: non classé (2026-12-30)
+- post 814129 par @Seba — sujet: non classé (2026-12-30)
+- post 814131 par @Victor_Bicknese — sujet: non classé (2026-12-30)
+- post 814219 par @Marcos_Babalawo — sujet: contact — `_TZE200_ahpcyzth` `TS0601` (2026-12-31)
+- post 814247 par @Seba — sujet: Wi-Fi local (2026-12-31)
+- post 814563 par @Seba — sujet: volet, erreur (2027-01-01)
+- post 814567 par @Victor_Bicknese — sujet: non classé (2027-01-01)
+- post 814578 par @Mike_Nono — sujet: Wi-Fi local (2027-01-01)
+- post 814815 par @Seba — sujet: non classé (2027-01-01)
 
