@@ -104,11 +104,11 @@
    "changedAt": "2027-01-01T13:35:53.294Z"
   },
   "r-homey": {
-   "checkedAt": "2026-12-26T11:37:04.137Z",
+   "checkedAt": "2027-01-02T12:08:25.593Z",
    "kind": "reddit",
    "what": "r/homey",
    "lastError": "403",
-   "backoffUntil": "2027-01-02T11:37:04.137Z"
+   "backoffUntil": "2027-01-09T12:08:25.593Z"
   },
   "r-homeassistant": {
    "checkedAt": "2026-12-27T11:43:24.188Z",
@@ -217,5 +217,5 @@
    }
   }
  },
- "updatedAt": "2027-01-01T13:35:53.294Z"
+ "updatedAt": "2027-01-02T12:08:25.593Z"
 }

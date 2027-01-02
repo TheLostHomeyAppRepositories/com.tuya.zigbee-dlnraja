@@ -1,27 +1,7 @@
 {
  "version": 1,
- "watermark": "2027-01-01T13:35:53.188Z",
+ "watermark": "2027-01-02T12:08:25.451Z",
  "seen": [
-  "self-maintain:2026-11-30",
-  "ci-fail:46403409535:1",
-  "ci-fail:46399657386:1",
-  "ci-fail:46393117410:1",
-  "ci-fail:46390906106:1",
-  "ci-fail:46382975281:1",
-  "ci-fail:46379527880:1",
-  "ci-fail:46374407371:1",
-  "ci-fail:46364313149:1",
-  "ci-fail:46286163853:2",
-  "watchdog-run:2026-11-30",
-  "automation-loop:2026-11-30",
-  "self-maintain:2026-12-01",
-  "ci-fail:46752289970:1",
-  "ci-fail:46752289746:1",
-  "ci-fail:46752289860:1",
-  "ci-fail:46741964850:1",
-  "ci-fail:46732397043:1",
-  "ci-fail:46730533341:1",
-  "ci-fail:46701151182:1",
   "watch:fdc18acb5c2b",
   "watch:7e68e8c7f40c",
   "watch:e4c2dd0a072f",
@@ -601,15 +581,35 @@
   "ci-fail:53057240016:1",
   "ci-fail:53031894919:1",
   "ci-fail:53019609188:1",
-  "ci-fail:53015576072:1"
+  "ci-fail:53015576072:1",
+  "watch:691207d2da94",
+  "watchdog-run:2027-01-01",
+  "automation-loop:2027-01-01",
+  "self-maintain:2027-01-02",
+  "ci-fail:53295027889:1",
+  "ci-fail:53295001328:1",
+  "ci-fail:53292136299:1",
+  "ci-fail:53284277455:1",
+  "ci-fail:53264194175:1",
+  "ci-fail:53238662395:1",
+  "ci-fail:53224703246:1",
+  "ci-fail:53218988710:1",
+  "ci-fail:53194525442:1",
+  "ci-fail:53183566104:1",
+  "ci-fail:53181597632:1",
+  "ci-fail:53171460660:1",
+  "ci-fail:53163595344:1",
+  "ci-fail:53155498681:1",
+  "ci-fail:53148457381:1",
+  "ci-fail:53145794691:1"
  ],
  "workflows": {
   "self-maintain": {
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "transient": 0,
    "warn": 0,
-   "okStreak": 65,
+   "okStreak": 66,
    "failStreak": 0,
    "last": [
     "ok",
@@ -623,7 +623,7 @@
     "ok",
     "ok"
    ],
-   "lastAt": "2027-01-01T13:35:38.830Z",
+   "lastAt": "2027-01-02T12:08:05.635Z",
    "hint": "relax"
   },
   "ci-self-check.yml": {
@@ -820,30 +820,30 @@
    "ok": 16,
    "fail": 0,
    "transient": 0,
-   "warn": 48,
+   "warn": 49,
    "okStreak": 16,
    "failStreak": 0,
    "last": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
     "warn",
-    "ok",
-    "ok",
-    "ok",
-    "ok",
-    "ok",
-    "ok",
     "warn",
     "warn",
     "warn"
    ],
-   "lastAt": "2026-12-30T12:45:57.838Z",
+   "lastAt": "2027-01-01T13:37:00.370Z",
    "hint": "relax"
   },
   "automation-loop": {
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "transient": 0,
    "warn": 0,
-   "okStreak": 64,
+   "okStreak": 65,
    "failStreak": 0,
    "last": [
     "ok",
@@ -857,7 +857,7 @@
     "ok",
     "ok"
    ],
-   "lastAt": "2026-12-30T12:46:12.163Z",
+   "lastAt": "2027-01-01T13:37:09.427Z",
    "hint": "relax"
   },
   "publish-stable.yml": {
@@ -933,17 +933,18 @@
   },
   "autonomy-watchdog.yml": {
    "ok": 0,
-   "fail": 2,
+   "fail": 3,
    "transient": 0,
    "warn": 0,
    "okStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "last": [
+    "fail",
     "fail",
     "fail"
    ],
-   "lastAt": "2027-01-01T13:35:42.537Z",
-   "hint": "normal"
+   "lastAt": "2027-01-02T12:08:09.771Z",
+   "hint": "backoff"
   },
   "kb-refresh.yml": {
    "ok": 1,
@@ -1040,18 +1041,22 @@
   },
   "draft-to-test-fleet.yml": {
    "ok": 0,
-   "fail": 4,
+   "fail": 7,
    "transient": 0,
-   "warn": 0,
+   "warn": 1,
    "okStreak": 0,
-   "failStreak": 4,
+   "failStreak": 7,
    "last": [
     "fail",
     "fail",
     "fail",
+    "fail",
+    "warn",
+    "fail",
+    "fail",
     "fail"
    ],
-   "lastAt": "2027-01-01T13:35:51.881Z",
+   "lastAt": "2027-01-02T12:08:18.926Z",
    "hint": "backoff"
   },
   "diag-autoreply-bastien.yml": {
@@ -1272,6 +1277,39 @@
   },
   "safe-sync-stable.yml": {
    "ok": 0,
+   "fail": 4,
+   "transient": 0,
+   "warn": 0,
+   "okStreak": 0,
+   "failStreak": 4,
+   "last": [
+    "fail",
+    "fail",
+    "fail",
+    "fail"
+   ],
+   "lastAt": "2027-01-02T12:08:10.670Z",
+   "hint": "backoff"
+  },
+  "crash-triage.yml": {
+   "ok": 0,
+   "fail": 0,
+   "transient": 5,
+   "warn": 0,
+   "okStreak": 0,
+   "failStreak": 0,
+   "last": [
+    "transient",
+    "transient",
+    "transient",
+    "transient",
+    "transient"
+   ],
+   "lastAt": "2027-01-02T12:08:22.433Z",
+   "hint": "normal"
+  },
+  "bastien-backport-nightly.yml": {
+   "ok": 0,
    "fail": 2,
    "transient": 0,
    "warn": 0,
@@ -1281,50 +1319,40 @@
     "fail",
     "fail"
    ],
-   "lastAt": "2027-01-01T13:35:43.548Z",
-   "hint": "normal"
-  },
-  "crash-triage.yml": {
-   "ok": 0,
-   "fail": 0,
-   "transient": 2,
-   "warn": 0,
-   "okStreak": 0,
-   "failStreak": 0,
-   "last": [
-    "transient",
-    "transient"
-   ],
-   "lastAt": "2027-01-01T13:35:50.651Z",
-   "hint": "normal"
-  },
-  "bastien-backport-nightly.yml": {
-   "ok": 0,
-   "fail": 1,
-   "transient": 0,
-   "warn": 0,
-   "okStreak": 0,
-   "failStreak": 1,
-   "last": [
-    "fail"
-   ],
-   "lastAt": "2027-01-01T13:35:47.135Z",
+   "lastAt": "2027-01-02T12:08:14.149Z",
    "hint": "normal"
   },
   "bastien-promote-upstream.yml": {
    "ok": 0,
-   "fail": 0,
-   "transient": 1,
+   "fail": 1,
+   "transient": 3,
    "warn": 0,
    "okStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "last": [
-    "transient"
+    "transient",
+    "transient",
+    "transient",
+    "fail"
    ],
-   "lastAt": "2027-01-01T13:35:49.603Z",
+   "lastAt": "2027-01-02T12:08:25.451Z",
    "hint": "normal"
   },
   "apple-home-coherence.yml": {
+   "ok": 0,
+   "fail": 2,
+   "transient": 0,
+   "warn": 0,
+   "okStreak": 0,
+   "failStreak": 2,
+   "last": [
+    "fail",
+    "fail"
+   ],
+   "lastAt": "2027-01-02T12:08:20.144Z",
+   "hint": "normal"
+  },
+  "deploy-pages.yml": {
    "ok": 0,
    "fail": 1,
    "transient": 0,
@@ -1334,7 +1362,20 @@
    "last": [
     "fail"
    ],
-   "lastAt": "2027-01-01T13:35:53.188Z",
+   "lastAt": "2027-01-02T12:08:21.325Z",
+   "hint": "normal"
+  },
+  "oss-lan-source-enrich.yml": {
+   "ok": 0,
+   "fail": 1,
+   "transient": 0,
+   "warn": 0,
+   "okStreak": 0,
+   "failStreak": 1,
+   "last": [
+    "fail"
+   ],
+   "lastAt": "2027-01-02T12:08:24.812Z",
    "hint": "normal"
   }
  }

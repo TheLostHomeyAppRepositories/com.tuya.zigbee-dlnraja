@@ -1,12 +1,36 @@
 {
-  "at": "2027-01-01T13:37:00.376Z",
+  "at": "2027-01-02T12:09:30.816Z",
   "checked": 72,
   "findings": [
     {
       "kind": "failing",
+      "sig": "3b6410a3030b",
+      "wf": "bastien-promote-upstream.yml",
+      "detail": "last 3 completed runs failed (newest https://github.com/TheLostHomeyAppRepositories/com.tuya.zigbee-dlnraja/actions/runs/53218988710)"
+    },
+    {
+      "kind": "failing",
+      "sig": "6d133d492054",
+      "wf": "crash-triage.yml",
+      "detail": "last 3 completed runs failed (newest https://github.com/TheLostHomeyAppRepositories/com.tuya.zigbee-dlnraja/actions/runs/53264194175)"
+    },
+    {
+      "kind": "failing",
       "sig": "691207d2da94",
       "wf": "draft-to-test-fleet.yml",
-      "detail": "last 3 completed runs failed (newest https://github.com/TheLostHomeyAppRepositories/com.tuya.zigbee-dlnraja/actions/runs/53129659426)"
+      "detail": "last 3 completed runs failed (newest https://github.com/TheLostHomeyAppRepositories/com.tuya.zigbee-dlnraja/actions/runs/53284277455)"
+    },
+    {
+      "kind": "failing",
+      "sig": "cedfed3e92a7",
+      "wf": "safe-sync-stable.yml",
+      "detail": "last 3 completed runs failed (newest https://github.com/TheLostHomeyAppRepositories/com.tuya.zigbee-dlnraja/actions/runs/53295027889)"
+    },
+    {
+      "kind": "repeated-failure",
+      "sig": "ci-a09254c97996",
+      "wf": ".github/workflows/safe-sync-stable.yml",
+      "detail": "4 failures in 72 h: Safe Sync master → stable-v5 (P52) failed on master (Sync safe changes to stable-v5 / Checkout stable-v5: unknown)"
     }
   ]
 }
